@@ -23,7 +23,7 @@ Since v1.0.0 `rdedup` attracted some user base, and with time improved considera
    * `-t` flag has been introduced to help with timing different parts of the pipeline, to help finding performance bottlenecks
    * asynchronous IO architecture have been added, in preparation for over-the-network backends
 
-[*] Take with a grain of salt. Use https://github.com/gilbertchen/benchmarking to draw your on conclusions.
+[*] Take with a grain of salt. Use https://github.com/gilbertchen/benchmarking to draw your own conclusions.
 
 
 ## Project status
