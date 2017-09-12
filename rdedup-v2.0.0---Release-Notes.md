@@ -16,8 +16,8 @@ Since v1.0.0 `rdedup` attracted some user base, and with time improved considera
    * [`store` pipeline is zero-copy and extremely multi-threaded](https://github.com/dpc/rdedup/wiki/Rust's-fearless-concurrency-in-rdedup)
    * new faster algorithms are implemented:
       * default CDC ("chunking") algorithm is now [FastCDC](https://www.usenix.org/node/196197); FastCDC is state of the art and `rdedup` is one of the first (maybe even the only, at the time of writting) Open Source data deduplication tool to have it
-      * blake2s is used for hashing
-      * zstd is used for compression
+      * blake2s is now default hashing algo
+      * zstd is default for compression
    * almost all parts of `rdedup` are now configurable with many algorithms to choose from
    * testing has been improved, particularly with end-to-end tests, giving greater confidence in rdedup reliability
    * `-t` flag has been introduced to help with timing different parts of the pipeline, to help finding performance bottlenecks
