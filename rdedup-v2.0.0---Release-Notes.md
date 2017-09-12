@@ -13,14 +13,14 @@ There is no single milestone or a feature that is responsible for the new major 
 Since v1.0.0 `rdedup` attracted some user base, and with time improved considerably:
 
 * `rdedup store` performance have been greatly improved, to the point where I'd like to think of it as `ripgrep` of dedup[*]:
-   * [`store` pipeline have been greatly paralized](https://github.com/dpc/rdedup/wiki/Rust's-fearless-concurrency-in-rdedup)
-   * new faster algorithms are being used:
-      * CDC ("chunking") algorithm is now very fast [FastCDC](https://www.usenix.org/node/196197); `rdedup` is one of the first (maybe even the only, at the time of writting) Open Source data deduplication tool to have it
+   * [`store` pipeline is zero-copy and extremely multi-threaded](https://github.com/dpc/rdedup/wiki/Rust's-fearless-concurrency-in-rdedup)
+   * new faster algorithms are implemented:
+      * default CDC ("chunking") algorithm is now [FastCDC](https://www.usenix.org/node/196197); FastCDC is state of the art and `rdedup` is one of the first (maybe even the only, at the time of writting) Open Source data deduplication tool to have it
       * blake2s is used for hashing
       * zstd is used for compression
-   * almost all parts of `rdedup` are now configurable with many alternative algorithms available
+   * almost all parts of `rdedup` are now configurable with many algorithms to choose from
    * testing has been improved, particularly with end-to-end tests, giving greater confidence in rdedup reliability
-   * `-t` flag has been introduced to help with timing different parts of the pipeline, to help finding performance bottlenecks and thus adjust algorithms and settings
+   * `-t` flag has been introduced to help with timing different parts of the pipeline, to help finding performance bottlenecks
    * asynchronous IO architecture have been added, in preparation for over-the-network backends
 
 [*] Take with a grain of salt. Use https://github.com/gilbertchen/benchmarking to draw your on conclusions.
