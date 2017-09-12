@@ -39,4 +39,8 @@ I'm very aware of project painpoints:
 
 The codebase is not as neat as it could be, and testing is not as comprehensive as it should be for a "production ready" product.
 
-I am planing to continue development toward `rdedup v3.0.0`. v3 will have a different repository format, to enable more efficient GC and other features.
+I am planing to continue development toward `rdedup v3.0.0` in the `master` branch. v3 will have a different repository format, to enable more efficient GC and other features. I'll continue to add fixes and smaller-scope enhancements to v2, now living in `2.0.0` branch.
+
+## Call for participation
+
+If you think `rdedup` seems like an interesting project, feel free to reach out! I'd be happy to mentor and help.
