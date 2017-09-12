@@ -1,4 +1,4 @@
-I'm happy to announce `rdedup` v2.0.0.
+I'm happy to announce `rdedup` v2.0.0!
 
 ## What's new
 
