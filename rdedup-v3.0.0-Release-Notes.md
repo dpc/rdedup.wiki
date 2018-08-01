@@ -2,7 +2,7 @@ I'm happy to announce `rdedup` v3.0.0!
 
 ## What's new
 
-* generational GC
+* incremental, generational GC
 * change in repo format
 * internal improvements
 
