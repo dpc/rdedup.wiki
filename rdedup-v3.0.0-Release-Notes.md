@@ -16,7 +16,7 @@ The repo format was changed, making it incompatible with the previous releases.
 ## Future plans
 
 Unfortunately, while this project is really useful, solid, and attracted quite a bit
-of attention, it's development mostly slowed down. The main author is content
+of attention, it's development slowed down. The main author is content
 with the current features,  reliability and he's busy
 with other things. There were some people and businesses interested in picking
 it up and improving for applications they were interested in, but nothing
