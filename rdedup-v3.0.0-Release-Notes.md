@@ -26,7 +26,8 @@ In a sense, v3 release is about releasing whatever is ready and letting
 the project be stable and useful to people that find it.
 
 The v3 repository format is incompatible with v2, mostly because the author
-had no time and energy to implement it. 
+had no time and energy to implement it. On the plus side, the current format
+is more future-proof.
 
 If you are interested in working on or using `rdedup`, don't worry - the
 project is still in great shape, and devs and users are still around. Join
