@@ -1,4 +1,4 @@
-This is a copy of [Rust's fearless concurrency in `rdedup`](https://dpc.pw/blog/2017/04/rusts-fearless-concurrency-in-rdedup/) from my blog.
+This is a copy of [Rust's fearless concurrency in `rdedup`](https://dpc.pw/rusts-fearless-concurrency-in-rdedup) from my blog.
 
 ## Introduction
 
