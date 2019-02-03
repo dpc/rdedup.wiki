@@ -6,6 +6,6 @@ Implementation is quite solid, test harnesses are making sure things don't break
 
 No major development work is being done or planed currently, because main author covered all personal needs, and is busy raising a family and other side-projects.
 
-There are some tools by 3rd party authors, using `rdedup-lib` in their tools.
+There are some tools by 3rd party authors, using `rdedup-lib` internally.
 
 Remote storage support was never finished, thought the core code is there.
